@@ -1,0 +1,154 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "32c9a9854e55e7b0059f857ce1de7810",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "No module named 'graz_bus'",
+          "traceback": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\user\\AppData\\Local\\Temp\\marimo_20824\\__marimo__cell_Hbol_.py\"</span>, line <span class=\"m\">8</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"nn\">graz_bus</span><span class=\"w\"> </span><span class=\"kn\">import</span> <span class=\"n\">add_length_km</span><span class=\"p\">,</span> <span class=\"n\">load_bus_lines</span>\n<span class=\"gr\">ModuleNotFoundError</span>: <span class=\"n\">No module named 'graz_bus'</span>\n</pre></div>\n</span>"
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"C:\\Users\\user\\AppData\\Local\\Temp\\marimo_20824\\__marimo__cell_Hbol_.py\"</span>, line <span class=\"m\">8</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"nn\">graz_bus</span><span class=\"w\"> </span><span class=\"kn\">import</span> <span class=\"n\">add_length_km</span><span class=\"p\">,</span> <span class=\"n\">load_bus_lines</span>\n<span class=\"gr\">ModuleNotFoundError</span>: <span class=\"n\">No module named 'graz_bus'</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "0b243b723efcd1ae1cd0f927aa37aea9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"maplibre-in-python-and-how-leafmap-wraps-it\">MapLibre in Python, and how leafmap wraps it</h1>\n<span class=\"paragraph\"><strong>Planning question:</strong> How is the bus network of Graz structured,\nand which lines are the longest?</span>\n<span class=\"paragraph\">MapLibre GL JS draws maps in the browser with WebGL. You describe\n<em>data</em> (a source) and <em>how to draw it</em> (a layer with <code>paint</code>).</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "865d29624f43683485bdea9e98aa3f21",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"part-1-maplibre-for-python\">Part 1: MapLibre for Python</h2>\n<span class=\"paragraph\">Three building blocks: <strong>map options</strong>, a <strong>source</strong> and a <strong>layer</strong>.\nNote: MapLibre uses <code>(longitude, latitude)</code>.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "0a4cc12878ea3ecaee9dc9f7308f4223",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"part-2-the-same-map-with-leafmap\">Part 2: The same map with leafmap</h2>\n<span class=\"paragraph\"><code>leafmap.maplibregl</code> builds on the MapLibre Python package.\n<code>add_gdf</code> does source + layer in one call, directly from GeoPandas.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "11f1c4286f925cd47f98e9b2ec4b2471",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"part-3-data-driven-styling-marimo\">Part 3: Data-driven styling + marimo</h2>\n<span class=\"paragraph\">The style reacts to a data column. The slider is a marimo UI element,\nso moving it re-runs the cells below.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "d1df447017664ff98987e8cb872611b5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"pure-maplibre-vs-leafmap\">Pure MapLibre vs. leafmap</h2>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>MapLibre for Python</th>\n<th>leafmap.maplibregl</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Data</td>\n<td>GeoJSON dict</td>\n<td>GeoDataFrame, file, URL</td>\n</tr>\n<tr>\n<td>Code</td>\n<td>source + layer objects</td>\n<td><code>add_gdf(..., paint=...)</code></td>\n</tr>\n<tr>\n<td>Control</td>\n<td>full style spec</td>\n<td>convenient shortcuts</td>\n</tr>\n</tbody>\n</table></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    }
+  ]
+}

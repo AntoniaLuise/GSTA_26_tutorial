@@ -1,0 +1,6 @@
+marimo
+leafmap
+maplibre[ipywidget]
+anywidget
+geopandas
+requests
